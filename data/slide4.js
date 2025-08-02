@@ -1,0 +1,6 @@
+(function(){var loadHandler=window['sl_{8E982B3C-DE0F-4174-BA2C-44E1D7A7BE23}'];loadHandler&&loadHandler(3, '<div id="spr0_7e070b6a"><div id="spr1_7e070b6a" class="kern slide"><img id="img2_7e070b6a" src="data/img1.png" width="960px" height="540px" alt="" style="left:0px;top:0px;"/></div><div id="spr2_7e070b6a" class="kern slide"><div id="spr3_7e070b6a" style="left:590px;top:81px;"><img id="img0_7e070b6a" src="data/img10.png" width="337" height="117" alt="Congratulations!\
+\
+You passed this review test\
+"/></div><div id="spr4_7e070b6a" style="top:-0px;"><img id="img1_7e070b6a" src="data/img11.gif" width="568.932" height="539.348" alt="A fireworks in the sky with Cosmo Clock 21 in the background\
+\
+Description automatically generated"/></div></div></div>', '{"s":[{"t":"Congratulations!\\n\\nYou passed this review test\\n","f":{"p":[{"s":0,"l":17,"i":0,"r":[{"s":0,"l":17}]},{"s":17,"l":1,"i":0,"r":[{"s":0,"l":1}]},{"s":18,"l":28,"i":0,"r":[{"s":0,"l":28}]}]}},{"a":"A fireworks in the sky with Cosmo Clock 21 in the background\\n\\nDescription automatically generated","b":"data\\/img9.png"}]}');})();
